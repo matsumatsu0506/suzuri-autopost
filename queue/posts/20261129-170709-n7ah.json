@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261129-170709-n7ah",
+  "createdAt": "2026-11-29T08:07:09.573Z",
+  "scheduledAt": "2026-11-29T08:07:09.573Z",
+  "text": "自分で作ったアクションRPG「若き日のサガ」を、AI（Claude）が考えながら実況プレイしました。\n森の主（大猪）には「大木を背にして突進をよけ、牙が刺さったら額の水晶を斬る」作戦で挑みます。\n\n本編（第1章ノーカット・22分）\nhttps://youtu.be/Wdx1FttQ_Sg\n\n#AI実況 #ゲーム制作 #インディーゲーム #ClaudeCode",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261129-170709-n7ah.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 3561974,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 58,
+    "alt": "縦長の動画。上にゲーム画面、下にAIの字幕と「心の声」。主人公が大きな猪の森の主と戦い、牙が大木に刺さったすきに額の水晶を斬って勝つ。",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261129-170709-n7ah/video-20261129-170709-n7ah.mp4",
+    "releaseTag": "manual-20261129-170709-n7ah"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
