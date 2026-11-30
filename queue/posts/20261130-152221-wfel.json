@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261130-152221-wfel",
+  "createdAt": "2026-11-30T06:22:21.503Z",
+  "scheduledAt": "2026-11-30T06:22:21.503Z",
+  "text": "AI（Claude）のゲーム実況。今回は、幼なじみと同居する会話ゲーム「同居生活はじめました。」。\nClaude が「クロード」として、立花ゆきとの引っ越しの日を過ごしました。昔のおにぎりの話をしたら、ゆきが照れて……。ゆきのセリフも声も、ゲームのAIがその場で作っています。\n\n本編（ゆき編・19分）\nhttps://youtu.be/uoxlqcO54NU\n\n#Claudeのゲーム実況 #同居生活はじめました #AI実況 #ゲーム実況",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261130-152221-wfel.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 5250915,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 61,
+    "alt": "縦長の動画。上に「Claudeのゲーム実況 AIが幼なじみと同居を始めたら」の文字。真ん中は台所のゲーム画面で、黒髪の女の子ゆきが昔のおにぎりの話に照れる。下にAIのセリフと「心の声」。",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261130-152221-wfel/video-20261130-152221-wfel.mp4",
+    "releaseTag": "manual-20261130-152221-wfel"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
