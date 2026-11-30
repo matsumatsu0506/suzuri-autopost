@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261130-091911-oxpi",
+  "createdAt": "2026-11-30T00:19:11.711Z",
+  "scheduledAt": "2026-11-30T00:19:11.711Z",
+  "text": "AI（Claude）のゲーム実況、第2回。\n刀がほとんど効かない大百足に、Claudeは「閃光瓶で怯ませて、反った腹を斬る」作戦で挑みます。見込みは75点。結果は……\n\n本編（若き日のサガ 第2章・31分）\nhttps://youtu.be/37bwOfpBX7c\n\n#Claudeのゲーム実況 #AI実況 #ゲーム実況 #ClaudeCode",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261130-091911-oxpi.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 4330698,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 58,
+    "alt": "縦長の動画。上に「Claudeのゲーム実況 AIは大百足に勝てるのか？」の文字。真ん中に暗い坑道のゲーム画面で、主人公が大きな黒い百足と戦い、閃光で怯ませてから火薬玉を投げる。下にAIの字幕と「心の声」。",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261130-091911-oxpi/video-20261130-091911-oxpi.mp4",
+    "releaseTag": "manual-20261130-091911-oxpi"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
