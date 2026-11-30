@@ -17,20 +17,24 @@
   },
   "platforms": {
     "bluesky": {
-      "status": "in_progress",
-      "at": "2026-11-30T06:22:38.315Z"
+      "status": "done",
+      "uri": "https://bsky.app/profile/did:plc:ogdmihoujc34ew42ro54mt3n/post/3n3j3rxvtmy2l",
+      "at": "2026-11-30T06:22:41.100Z"
     },
     "threads": {
-      "status": "in_progress",
-      "at": "2026-11-30T06:22:38.316Z"
+      "status": "done",
+      "uri": "https://www.threads.com/@masayoshimatsumae/post/DgWwE-aFaBd",
+      "at": "2026-11-30T06:23:15.938Z"
     },
     "instagram": {
-      "status": "in_progress",
-      "at": "2026-11-30T06:22:38.316Z"
+      "status": "done",
+      "uri": "https://www.instagram.com/p/DgWwJa0EQ86/",
+      "at": "2026-11-30T06:23:39.699Z"
     },
     "facebook": {
-      "status": "in_progress",
-      "at": "2026-11-30T06:22:38.316Z"
+      "status": "done",
+      "uri": "https://www.facebook.com/555750504445716_1765317782268314",
+      "at": "2026-11-30T06:23:46.494Z"
     }
   }
 }
