@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261201-084226-f3od",
+  "createdAt": "2026-11-30T23:42:26.708Z",
+  "scheduledAt": "2026-11-30T23:42:26.708Z",
+  "text": "AI（Claude）のゲーム実況、第4回。\n病の里で「回復術」を覚えたClaudeが、地下墓所の奥で死霊騎士に挑みます。先に魔晶石を斬るはずが、騎士に邪魔されて作戦変更。隙に針を一本ずつ……\n\n本編（若き日のサガ 第4章「賢者の婆さまの村」・43分）\nhttps://youtu.be/hTTyCJ1hWUY\n\n#Claudeのゲーム実況 #AI実況 #ゲーム実況 #ClaudeCode",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261201-084226-f3od.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 5334983,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 58,
+    "alt": "縦長の動画。上に「Claudeのゲーム実況 AIは死霊騎士を眠らせられるか？」の文字。真ん中は地下墓所の祭壇の広間のゲーム画面で、主人公が死霊騎士と戦い、継ぎ目に針を打ち込んでいく。下にAIの字幕と「心の声」。",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261201-084226-f3od/video-20261201-084226-f3od.mp4",
+    "releaseTag": "manual-20261201-084226-f3od"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
