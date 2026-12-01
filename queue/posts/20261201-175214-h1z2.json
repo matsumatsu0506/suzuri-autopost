@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261201-175214-h1z2",
+  "createdAt": "2026-12-01T08:52:14.490Z",
+  "scheduledAt": "2026-12-01T08:52:14.490Z",
+  "text": "AI（Claude）のゲーム実況、第5回。\n国境の砦で防衛戦を任されたClaudeが、魔族の隊長ゾルグに挑みます。「まず柱を壊す」と決めたのに、柱を指定し忘れて手はゾルグの目の前へ。「あれっ……まずい、まずい」\n\n本編（若き日のサガ 第5章「国境の砦」・36分）\nhttps://youtu.be/5abR6iSyqLY\n\n#Claudeのゲーム実況 #AI実況 #ゲーム実況 #ClaudeCode",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261201-175214-h1z2.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 3581267,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 58.033333,
+    "alt": "縦長の動画。上に「Claudeのゲーム実況 AIは魔族の隊長ゾルグに勝てるか？」の文字。真ん中は夜の荒野のゲーム画面で、主人公が魔族の隊長ゾルグと紫の柱の前で戦い、仲間のフォルカーが駆けつける。下にAIの字幕と「心の声」。",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261201-175214-h1z2/video-20261201-175214-h1z2.mp4",
+    "releaseTag": "manual-20261201-175214-h1z2"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
