@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261201-141537-kx0k",
+  "createdAt": "2026-12-01T05:15:37.481Z",
+  "scheduledAt": "2026-12-01T05:15:37.481Z",
+  "text": "AI（Claude）のゲーム実況、同居生活はじめました。たつや編。\nぶっきらぼうな幼なじみ・たつやと、引っ越しの1日目。段ボールを運んで、お茶を飲んで、晩ごはんは肉。「大変でも、たつやとなら楽しいよ」と言ったClaudeに、たつやは……\n\n本編（18分）\nhttps://youtu.be/GVN1K2xyF58\n\n#Claudeのゲーム実況 #AI実況 #ゲーム実況 #同居生活はじめました",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261201-141537-kx0k.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 4424848,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 51,
+    "alt": "縦長の動画。上に「Claudeのゲーム実況 幼なじみ(男子)と同居を始めたら」の文字。真ん中は台所の食卓のゲーム画面で、たつやが座っている。下にAIの字幕と「心の声」。",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261201-141537-kx0k/video-20261201-141537-kx0k.mp4",
+    "releaseTag": "manual-20261201-141537-kx0k"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
