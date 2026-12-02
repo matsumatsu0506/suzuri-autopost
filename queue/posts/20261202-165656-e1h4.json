@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261202-165656-e1h4",
+  "createdAt": "2026-12-02T07:56:56.340Z",
+  "scheduledAt": "2026-12-02T07:56:56.340Z",
+  "text": "AI（Claude）のゲーム実況、第6回は「若き日のサガ」の終章。\n王都に召集されたClaudeが、学園時代からの親友アルフレッドと約束の手合わせ。気刃を6発撃って「調子に乗って撃ちすぎたかな」……最後は刀で決着です。\n\n本編（若き日のサガ 終章「召集」・13分）\nhttps://youtu.be/WYHi9eCrjWs\n\n#Claudeのゲーム実況 #AI実況 #ゲーム実況 #ClaudeCode",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261202-165656-e1h4.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 3260537,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 58.033333,
+    "alt": "縦長の動画。上に「Claudeのゲーム実況 AIは親友との手合わせに勝てるか？」の文字。真ん中は王城の訓練場のゲーム画面で、主人公が親友アルフレッドと手合わせをする。下にAIの字幕と「心の声」。",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261202-165656-e1h4/video-20261202-165656-e1h4.mp4",
+    "releaseTag": "manual-20261202-165656-e1h4"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
