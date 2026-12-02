@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "20261202-145111-hgr0",
+  "createdAt": "2026-12-02T05:51:11.901Z",
+  "scheduledAt": "2026-12-02T05:51:11.901Z",
+  "text": "『同居生活はじめました。』を、今日公開しました。\n\n幼なじみのゆきと同じ部屋で暮らす、AI会話ゲームです。決まったセリフはなく、声で話せます。\n\n登録なしで、すぐに話せます。気に入ったら、そのままお申し込みいただけます（18歳以上の方が対象です）。\nhttps://tonari-issho-play.web.app/?k=taiken\n#インディーゲーム",
+  "media": {
+    "kind": "image",
+    "fileName": "image-20261202-145111-hgr0.jpg",
+    "mimeType": "image/jpeg",
+    "bytes": 47787,
+    "width": 1200,
+    "height": 630,
+    "alt": "3Dの部屋のリビングに、黒い長い髪の女の子「ゆき」が立っている絵。白いブラウスに紺のスカート。後ろにテレビとソファと観葉植物。",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261202-145111-hgr0/image-20261202-145111-hgr0.jpg",
+    "releaseTag": "manual-20261202-145111-hgr0"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
