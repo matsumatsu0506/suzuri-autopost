@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261209-102052-d3pl",
+  "createdAt": "2026-12-09T01:20:52.480Z",
+  "scheduledAt": "2026-12-11T09:00:00.000Z",
+  "text": "インストールなし、ブラウザで遊べる3DのRPG。\n広いフィールド、3Dの町、コマンドバトルと魔法。\nhttps://youtu.be/8MW5pY6QLps\n(Instagramの方は YouTubeで『灰の剣士』を検索)\n#インディーゲーム #RPG #ブラウザゲーム",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261209-102052-d3pl.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 2511503,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 21.589,
+    "alt": "ブラウザRPG『灰の剣士』のプレイ画面。3Dの町とフィールド、コマンドバトル。",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261209-102052-d3pl/video-20261209-102052-d3pl.mp4",
+    "releaseTag": "manual-20261209-102052-d3pl"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
