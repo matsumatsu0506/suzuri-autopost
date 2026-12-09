@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261209-102033-lz5w",
+  "createdAt": "2026-12-09T01:20:33.944Z",
+  "scheduledAt": "2026-12-09T01:20:33.944Z",
+  "text": "目が見えなくても遊べるRPGを作りました。\nメニューも、キーを押すと読み上げます。見える人も同じゲームを遊べます。\nhttps://youtu.be/8MW5pY6QLps\n(Instagramの方は YouTubeで『灰の剣士』を検索)\n#インディーゲーム #RPG #アクセシビリティ",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261209-102033-lz5w.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 1636504,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 21.101,
+    "alt": "ブラウザRPG『灰の剣士』のプレイ画面。メニューの読み上げ場面と3Dの町。",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261209-102033-lz5w/video-20261209-102033-lz5w.mp4",
+    "releaseTag": "manual-20261209-102033-lz5w"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
