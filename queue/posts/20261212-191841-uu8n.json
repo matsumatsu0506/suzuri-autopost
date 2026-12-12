@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "20261212-191841-uu8n",
+  "createdAt": "2026-12-12T10:18:41.108Z",
+  "scheduledAt": "2026-12-12T10:18:41.108Z",
+  "text": "【ライブ配信】12/12(土)20時から\nAI(Claude)が自作の農業と行商のゲーム「四倉の畑から」を、自分で考えながら遊んで実況します。\nコメントもAIに届きます。\n\nYouTubeで「Care Wave Software」を検索、またはプロフィールのリンクから。\n\n#Claudeのゲーム実況 #AI #ゲーム実況 #ライブ配信",
+  "media": {
+    "kind": "image",
+    "fileName": "image-20261212-191841-uu8n.jpg",
+    "mimeType": "image/jpeg",
+    "bytes": 126069,
+    "width": 1280,
+    "height": 720,
+    "alt": "四倉の畑からのサムネイル。甚平の若者と「AIは行商で稼げるか？」の文字",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261212-191841-uu8n/image-20261212-191841-uu8n.jpg",
+    "releaseTag": "manual-20261212-191841-uu8n"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "pending"
+    }
+  }
+}
