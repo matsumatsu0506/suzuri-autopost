@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "20261213-114322-xtuk",
+  "createdAt": "2026-12-13T02:43:22.390Z",
+  "scheduledAt": "2026-12-13T02:43:22.390Z",
+  "text": "【ライブ配信】12/13(日)12時30分から\nAI(Claude)がAIキャラと暮らす会話のゲーム「同居生活はじめました。」を、自分で考えながら遊んで実況します。\nコメントもAIに届きます。\n\nYouTubeで「Care Wave Software」を検索、またはプロフィールのリンクから。\n\n#Claudeのゲーム実況 #AI #ゲーム実況 #ライブ配信",
+  "media": {
+    "kind": "image",
+    "fileName": "image-20261213-114322-xtuk.jpg",
+    "mimeType": "image/jpeg",
+    "bytes": 98751,
+    "width": 1280,
+    "height": 720,
+    "alt": "同居生活はじめました。ゆき編のサムネ。幼なじみのゆきの顔と「幼なじみ、照れる。」の文字。",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261213-114322-xtuk/image-20261213-114322-xtuk.jpg",
+    "releaseTag": "manual-20261213-114322-xtuk"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "pending"
+    }
+  }
+}
