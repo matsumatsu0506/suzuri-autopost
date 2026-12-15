@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261216-083101-upfu",
+  "createdAt": "2026-12-15T23:31:01.209Z",
+  "scheduledAt": "2026-12-24T10:00:00.000Z",
+  "text": "Claude Codeに、最初に何と話しかける？\n\nClaude Codeをパソコンに入れたら、最初はこう話しかけます。\n\n本編（Claude Code入門 第2回）\nhttps://youtu.be/hEpMeh5NS_I\n\n#Claude #ClaudeCode #AI #アプリ開発",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261216-083101-upfu.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 2666141,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 34.476,
+    "alt": "講座「Claude Code入門」第2回の一場面。Claude Codeに、最初に何と話しかける？",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261216-083101-upfu/video-20261216-083101-upfu.mp4",
+    "releaseTag": "manual-20261216-083101-upfu"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
