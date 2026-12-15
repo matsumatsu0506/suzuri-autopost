@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261216-083139-76qj",
+  "createdAt": "2026-12-15T23:31:39.463Z",
+  "scheduledAt": "2027-01-07T10:00:00.000Z",
+  "text": "Claude Codeに公開前の点検を頼んだら、メールアドレスが見つかった\n\n公開前にAIに点検を頼んだら、Gitの記録に入ったメールアドレスに気づいてくれました。\n\n本編（Claude Code入門 第6回）\nhttps://youtu.be/Stn2beAoj0k\n\n#Claude #ClaudeCode #AI #アプリ開発",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261216-083139-76qj.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 8128456,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 52.869,
+    "alt": "講座「Claude Code入門」第6回の一場面。Claude Codeに公開前の点検を頼んだら、メールアドレスが見つかった",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261216-083139-76qj/video-20261216-083139-76qj.mp4",
+    "releaseTag": "manual-20261216-083139-76qj"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
