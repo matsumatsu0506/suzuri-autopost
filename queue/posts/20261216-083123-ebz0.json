@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261216-083123-ebz0",
+  "createdAt": "2026-12-15T23:31:23.710Z",
+  "scheduledAt": "2026-12-31T10:00:00.000Z",
+  "text": "Claude Codeが作った計算、そのまま信じていい？\n\nAIが作った計算は、必ず電卓で確かめます。端と選び直しも表にして。\n\n本編（Claude Code入門 第4回）\nhttps://youtu.be/HqTvkPbfr2I\n\n#Claude #ClaudeCode #AI #アプリ開発",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261216-083123-ebz0.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 2044343,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 53.333333,
+    "alt": "講座「Claude Code入門」第4回の一場面。Claude Codeが作った計算、そのまま信じていい？",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261216-083123-ebz0/video-20261216-083123-ebz0.mp4",
+    "releaseTag": "manual-20261216-083123-ebz0"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
