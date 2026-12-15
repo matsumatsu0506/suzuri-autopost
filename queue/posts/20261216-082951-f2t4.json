@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "20261216-082951-f2t4",
+  "createdAt": "2026-12-15T23:29:51.503Z",
+  "scheduledAt": "2026-12-15T23:29:51.503Z",
+  "text": "新シリーズのお知らせ\nYouTube「Claude Code入門（プログラミング経験ゼロから）」全7回を、12/19（金）20時から、毎週火・金の20時に公開します。\n\nプログラミングを習ったことのない治療院長が、AI「Claude Code」に日本語で頼んで、業務のアプリを作ってきました。目が見えにくくても作れました。始め方から、療養費の申請書アプリを作った話まで、順番にお見せします。\n\nhttps://www.youtube.com/@CareWaveSoftware\n#Claude #ClaudeCode #AI",
+  "media": {
+    "kind": "image",
+    "fileName": "image-20261216-082951-f2t4.jpg",
+    "mimeType": "image/jpeg",
+    "bytes": 142525,
+    "width": 1080,
+    "height": 1350,
+    "alt": "新シリーズ「Claude Code入門 プログラミング経験ゼロから 全7回」の告知。12/19（金）20時スタート、毎週火・金20時に公開。第1回のサムネイル入り。",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261216-082951-f2t4/image-20261216-082951-f2t4.jpg",
+    "releaseTag": "manual-20261216-082951-f2t4"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
