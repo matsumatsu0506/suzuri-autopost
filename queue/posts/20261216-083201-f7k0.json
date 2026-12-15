@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261216-083201-f7k0",
+  "createdAt": "2026-12-15T23:32:01.611Z",
+  "scheduledAt": "2027-01-10T10:00:00.000Z",
+  "text": "Claude Codeで作った申請書アプリに、あえて書かせない欄がある\n\n病名や診察日は、お医者さんが診察して書く欄。便利でも、アプリに先回りして書かせません。\n\n本編（Claude Code入門 第7回）\nhttps://youtu.be/1RcC-n2uxRM\n\n#Claude #ClaudeCode #AI #アプリ開発",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261216-083201-f7k0.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 1359290,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 35.483,
+    "alt": "講座「Claude Code入門」第7回の一場面。Claude Codeで作った申請書アプリに、あえて書かせない欄がある",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261216-083201-f7k0/video-20261216-083201-f7k0.mp4",
+    "releaseTag": "manual-20261216-083201-f7k0"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
