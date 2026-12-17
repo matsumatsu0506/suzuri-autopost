@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261217-182902-fkmq",
+  "createdAt": "2026-12-17T09:29:02.787Z",
+  "scheduledAt": "2026-12-17T12:00:00.000Z",
+  "text": "立花ゆきが、AIで作ったオリジナル曲を1曲まるごと踊りました（動画は最後のサビ）\n曲はGemini、振付はmvnt、Blenderで踊らせる作業はClaude Code\n1曲まるごとはYouTubeで\nhttps://youtube.com/shorts/hcukmSxqUag\n#3Dダンス #VRoid #Blender #AI",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261217-182902-fkmq.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 7584879,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 21.533008,
+    "alt": "水色のメイド風ワンピースを着た黒髪の3Dキャラクター「立花ゆき」が、ピンクと水色の光の舞台で踊る縦長の動画（最後のサビ・約21秒）",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261217-182902-fkmq/video-20261217-182902-fkmq.mp4",
+    "releaseTag": "manual-20261217-182902-fkmq"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
