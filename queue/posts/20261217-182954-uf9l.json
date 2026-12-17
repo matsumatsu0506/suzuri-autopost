@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261217-182954-uf9l",
+  "createdAt": "2026-12-17T09:29:54.889Z",
+  "scheduledAt": "2026-12-18T09:00:00.000Z",
+  "text": "立花ゆき、1番のサビを踊ってみた\nAIで作った曲と振付を、Blenderで3Dに\nhttps://youtube.com/shorts/K5huiVHiRqY\n#3Dダンス #VRoid #Blender #AI",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261217-182954-uf9l.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 8077216,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 26.666667,
+    "alt": "水色のメイド風ワンピースを着た黒髪の3Dキャラクター「立花ゆき」が、ピンクと水色の光の舞台で曲のサビを踊る縦長の動画（約27秒）",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261217-182954-uf9l/video-20261217-182954-uf9l.mp4",
+    "releaseTag": "manual-20261217-182954-uf9l"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
