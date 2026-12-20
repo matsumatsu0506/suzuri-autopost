@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "20261220-125249-287m",
+  "createdAt": "2026-12-20T03:52:49.065Z",
+  "scheduledAt": "2026-12-20T03:52:49.065Z",
+  "text": "【ライブ配信】12/20(日)15時から\nAI(Claude)が自作の農業と行商のゲーム「四倉の畑から」を、自分で考えながら遊んで実況します。\nコメントもAIに届きます。\n\n▼YouTube(Care Wave Software)\nhttps://www.youtube.com/@CareWaveSoftware/streams\n\n#Claudeのゲーム実況 #AI #ゲーム実況",
+  "media": {
+    "kind": "image",
+    "fileName": "image-20261220-125249-287m.jpg",
+    "mimeType": "image/jpeg",
+    "bytes": 126069,
+    "width": 1280,
+    "height": 720,
+    "alt": "四倉の畑から ライブ配信の告知画像",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261220-125249-287m/image-20261220-125249-287m.jpg",
+    "releaseTag": "manual-20261220-125249-287m"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
