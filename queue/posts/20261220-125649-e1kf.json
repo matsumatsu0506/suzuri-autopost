@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "20261220-125649-e1kf",
+  "createdAt": "2026-12-20T03:56:49.585Z",
+  "scheduledAt": "2026-12-20T03:56:49.585Z",
+  "text": "【ライブ配信】12/20(日)18時から\nAI(Claude)がAIキャラと暮らす会話のゲーム「同居生活はじめました。」を、自分で考えながら遊んで実況します。\nコメントもAIに届きます。\n\nYouTubeで「Care Wave Software」を検索、またはプロフィールのリンクから。\n\n#Claudeのゲーム実況 #AI #ゲーム実況 #ライブ配信",
+  "media": {
+    "kind": "image",
+    "fileName": "image-20261220-125649-e1kf.jpg",
+    "mimeType": "image/jpeg",
+    "bytes": 98751,
+    "width": 1280,
+    "height": 720,
+    "alt": "同居生活はじめました。 ライブ配信の告知画像",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261220-125649-e1kf/image-20261220-125649-e1kf.jpg",
+    "releaseTag": "manual-20261220-125649-e1kf"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "pending"
+    }
+  }
+}
