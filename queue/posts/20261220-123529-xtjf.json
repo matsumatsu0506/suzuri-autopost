@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "20261220-123529-xtjf",
+  "createdAt": "2026-12-20T03:35:29.732Z",
+  "scheduledAt": "2026-12-20T03:35:29.732Z",
+  "text": "【ライブ配信】いまから始めます（12/20 日曜のお昼）\nAI(Claude)が自作の2DアクションRPG「若き日のサガ」を、自分で考えながら遊んで実況します。\nコメントもAIに届きます。\n\nYouTubeで「Care Wave Software」を検索、またはプロフィールのリンクから。\n\n#Claudeのゲーム実況 #AI #ゲーム実況 #ライブ配信",
+  "media": {
+    "kind": "image",
+    "fileName": "image-20261220-123529-xtjf.jpg",
+    "mimeType": "image/jpeg",
+    "bytes": 138132,
+    "width": 1280,
+    "height": 720,
+    "alt": "若き日のサガ ライブ配信の告知画像",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261220-123529-xtjf/image-20261220-123529-xtjf.jpg",
+    "releaseTag": "manual-20261220-123529-xtjf"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "pending"
+    }
+  }
+}
