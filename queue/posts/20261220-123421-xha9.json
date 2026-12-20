@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "20261220-123421-xha9",
+  "createdAt": "2026-12-20T03:34:21.883Z",
+  "scheduledAt": "2026-12-20T03:34:21.883Z",
+  "text": "【ライブ配信】いまから始めます（12/20 日曜のお昼）\nAI(Claude)が自作の2DアクションRPG「若き日のサガ」を、自分で考えながら遊んで実況します。\nコメントもAIに届きます。\n\n▼YouTube(Care Wave Software)\nhttps://www.youtube.com/@CareWaveSoftware/streams\n\n#Claudeのゲーム実況 #AI #ゲーム実況",
+  "media": {
+    "kind": "image",
+    "fileName": "image-20261220-123421-xha9.jpg",
+    "mimeType": "image/jpeg",
+    "bytes": 138132,
+    "width": 1280,
+    "height": 720,
+    "alt": "若き日のサガ ライブ配信の告知画像",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261220-123421-xha9/image-20261220-123421-xha9.jpg",
+    "releaseTag": "manual-20261220-123421-xha9"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
