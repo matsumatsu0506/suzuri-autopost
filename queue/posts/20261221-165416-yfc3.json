@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "20261221-165416-yfc3",
+  "createdAt": "2026-12-21T07:54:16.205Z",
+  "scheduledAt": "2026-12-21T11:00:00.000Z",
+  "text": "【改訂版】3D舞台『紅の約束 第一章』を公開しました。\n\n自作の小説を、VRoidのキャラクターたちが2.5次元舞台のように演じる60分の舞台劇です。\n12月17日の版から、手に持つ小物・衣装・舞台装置を作り直しました。\n\n▼本編(60分)\nhttps://youtu.be/hgRJUD1piqk\n\n#紅の約束 #3D舞台 #VRoid #Unity #ClaudeCode",
+  "media": {
+    "kind": "image",
+    "fileName": "image-20261221-165416-yfc3.jpg",
+    "mimeType": "image/jpeg",
+    "bytes": 97817,
+    "width": 1280,
+    "height": 720,
+    "alt": "3D舞台『紅の約束 第一章』のサムネイル。赤い髪にエプロン姿の少女と、「紅の約束 第一章 3Dキャラが演じる舞台 全60分」の文字",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261221-165416-yfc3/image-20261221-165416-yfc3.jpg",
+    "releaseTag": "manual-20261221-165416-yfc3"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
