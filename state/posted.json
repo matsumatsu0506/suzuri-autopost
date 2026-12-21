@@ -116,9 +116,9 @@
       "title": "青龍（せいりゅう）"
     },
     "19197589": {
-      "lastPostedAt": "2026-12-01T10:04:45.735Z",
-      "postCount": 5,
-      "lastText": "朱雀（すざく） ステッカー（ステッカー / 税込622円）を SUZURI で販売しています。",
+      "lastPostedAt": "2026-12-21T00:35:36.076Z",
+      "postCount": 6,
+      "lastText": "朱雀（すざく） 缶バッジ（缶バッジ / 税込902円）を SUZURI で販売しています。",
       "title": "朱雀（すざく）"
     },
     "19197614": {
@@ -237,15 +237,15 @@
     }
   },
   "recentMaterialIds": [
+    19197589,
     19197561,
-    19192774,
-    19192757
+    19192774
   ],
   "lastRun": {
-    "at": "2026-12-20T15:25:31.100Z",
-    "slot": "evening",
-    "materialId": 19197561,
-    "productId": 81203762,
+    "at": "2026-12-21T00:35:36.076Z",
+    "slot": "morning",
+    "materialId": 19197589,
+    "productId": 81203852,
     "status": "success"
   }
 }
