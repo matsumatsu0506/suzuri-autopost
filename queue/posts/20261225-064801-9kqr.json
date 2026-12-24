@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261225-064801-9kqr",
+  "createdAt": "2026-12-24T21:48:01.374Z",
+  "scheduledAt": "2026-12-26T09:00:00.000Z",
+  "text": "ケモミミの子、2番のサビをアイドル風に踊ってみた\n手を振って、手拍子して、最後はウインクとピース。腰の振りも入れました\nhttps://youtube.com/shorts/IMsJJA2OhmM\n#3Dダンス #VRoid #Blender #AI",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261225-064801-9kqr.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 8538294,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 30.046009,
+    "alt": "銀色の長い髪とケモミミ、金色の目の3Dキャラクターが、チョコがたれたような飾りの青いパーカーを着て、ハートと光の玉が浮かぶピンクの舞台で、手を振ったり手拍子をしたりしながら、腰を振ってアイドル風に踊る縦長の動画（約30秒）。最後はウインクとピース",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261225-064801-9kqr/video-20261225-064801-9kqr.mp4",
+    "releaseTag": "manual-20261225-064801-9kqr"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
