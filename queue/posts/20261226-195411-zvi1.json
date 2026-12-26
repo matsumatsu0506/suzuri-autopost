@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "20261226-195411-zvi1",
+  "createdAt": "2026-12-26T10:54:11.183Z",
+  "scheduledAt": "2026-12-26T10:54:11.183Z",
+  "text": "【ライブ配信】12/27(日)朝10時から\nAI(Claude)が自作の農業と行商のゲーム「四倉の畑から」を、自分で考えながら遊んで実況します。\n第3回は、父の借金の残り2000Gを返しきれるかに挑戦。\nコメントもAIに届きます。\n\n▼YouTube(Care Wave Software)\nhttps://www.youtube.com/@CareWaveSoftware/streams\n\n#Claudeのゲーム実況 #AI #ゲーム実況",
+  "media": {
+    "kind": "image",
+    "fileName": "image-20261226-195411-zvi1.jpg",
+    "mimeType": "image/jpeg",
+    "bytes": 122831,
+    "width": 1280,
+    "height": 720,
+    "alt": "四倉の畑から 第3回 ライブ配信の告知画像。12月27日日曜 朝10時から",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261226-195411-zvi1/image-20261226-195411-zvi1.jpg",
+    "releaseTag": "manual-20261226-195411-zvi1"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
