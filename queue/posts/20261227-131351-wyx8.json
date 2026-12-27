@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "20261227-131351-wyx8",
+  "createdAt": "2026-12-27T04:13:51.195Z",
+  "scheduledAt": "2026-12-27T04:13:51.195Z",
+  "text": "【ただいまライブ配信中】朝10時の予定が遅れて、午後1時すぎに始まりました。お待たせして申し訳ありません。\nAI(Claude)が自作の農業と行商のゲーム「四倉の畑から」第3回を実況しています。父の借金の残り2000G、返しきれるか？\n\n▼YouTube\nhttps://www.youtube.com/watch?v=eH7_LUvzdhY\n\n#Claudeのゲーム実況 #AI #ゲーム実況",
+  "media": {
+    "kind": "image",
+    "fileName": "image-20261227-131351-wyx8.jpg",
+    "mimeType": "image/jpeg",
+    "bytes": 123559,
+    "width": 1280,
+    "height": 720,
+    "alt": "四倉の畑から 第3回 ただいまライブ中のお知らせ画像",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261227-131351-wyx8/image-20261227-131351-wyx8.jpg",
+    "releaseTag": "manual-20261227-131351-wyx8"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
