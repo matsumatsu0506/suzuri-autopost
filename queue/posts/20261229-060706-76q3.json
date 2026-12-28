@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "20261229-060706-76q3",
+  "createdAt": "2026-12-28T21:07:06.721Z",
+  "scheduledAt": "2027-01-03T09:00:00.000Z",
+  "text": "「こおりのふり」氷の子が踊ってみた\nつんとすまして氷のふり。でも「パリン」で割れて、恋で溶けちゃう冬のうたです\n歌：東北ずん子（NEUTRINO）\nhttps://youtube.com/shorts/L6fm81j1AdY\n#3Dダンス #VRoid #Blender #AI",
+  "media": {
+    "kind": "video",
+    "fileName": "video-20261229-060706-76q3.mp4",
+    "mimeType": "video/mp4",
+    "bytes": 9349231,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 30.016,
+    "alt": "長い水色の髪に白いブレザーの3Dキャラクターが、雪の夜のもみの木の前で踊る縦長の動画（約30秒）。前半はつんとすました顔、途中で氷が割れると背景が紫の暖かい夜に変わり、ほおを赤くして顔を隠したりウインクしたりする",
+    "url": "https://github.com/matsumatsu0506/suzuri-autopost/releases/download/manual-20261229-060706-76q3/video-20261229-060706-76q3.mp4",
+    "releaseTag": "manual-20261229-060706-76q3"
+  },
+  "platforms": {
+    "bluesky": {
+      "status": "pending"
+    },
+    "threads": {
+      "status": "pending"
+    },
+    "instagram": {
+      "status": "pending"
+    },
+    "facebook": {
+      "status": "pending"
+    }
+  }
+}
