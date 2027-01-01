@@ -18,16 +18,20 @@
   },
   "platforms": {
     "bluesky": {
-      "status": "pending"
+      "status": "in_progress",
+      "at": "2027-01-01T09:37:42.026Z"
     },
     "threads": {
-      "status": "pending"
+      "status": "in_progress",
+      "at": "2027-01-01T09:37:42.026Z"
     },
     "instagram": {
-      "status": "pending"
+      "status": "in_progress",
+      "at": "2027-01-01T09:37:42.026Z"
     },
     "facebook": {
-      "status": "pending"
+      "status": "in_progress",
+      "at": "2027-01-01T09:37:42.026Z"
     }
   }
 }
